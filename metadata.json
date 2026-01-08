@@ -1,0 +1,7 @@
+{
+  "name": "Somnium - Audio Dream Journal",
+  "description": "A mystical audio journal that records your dreams and uses AI to interpret the subconscious messages, archetypes, and emotions hidden within them.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
